@@ -1,7 +1,7 @@
 <h1 align="left">Alison Araújo 👋</h1>
 
 <p align="left">
-  <strong>Mobile Developer</strong> com foco em <strong>React Native, Swift e Kotlin</strong>, atuando com aplicações em produção, integrações nativas, APIs, cloud e automação.
+  <strong>Mobile &amp; Backend Developer</strong> com foco em <strong>React Native, Swift e Kotlin</strong> no mobile e <strong>Java + Spring Boot</strong> no backend, atuando com aplicações em produção, integrações nativas, APIs REST, cloud e automação.
 </p>
 
 ---
